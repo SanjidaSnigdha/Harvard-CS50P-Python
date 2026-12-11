@@ -1,0 +1,10 @@
+name = input("What's your name?")
+
+if name == "Sara" or name=="Saba"
+    print("Hi,Sara")
+elif name == "Snigdha":
+    print("Hi,Snigdha")    
+elif name == "Jhon":
+    print("Hi,Jhon")  
+else:
+    print("Who?")      
