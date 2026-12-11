@@ -1,0 +1,11 @@
+# Ask user for their name
+name = input("What is your name?")
+
+# Remove whitespace from str
+name = name.strip()
+
+# Capitalize user's name
+name =
+
+# Say hello to user 
+print(f"hello,{name}" )

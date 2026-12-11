@@ -1,0 +1,12 @@
+score = int(input("Score:"))
+
+if 90<= score and score<=100:
+     print("Grade:A")
+elif 80<= score and score <90:
+     print("Grade:B")
+elif scor and score <80:
+     print("Grade:C")
+elif score>=60 and score<70:
+     print("Grade:D")
+else:
+     print("Grade:F")     
