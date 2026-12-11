@@ -1,0 +1,15 @@
+def main():
+    number = get_number()
+    meow(3)
+
+
+    def get_number():
+        while
+
+
+def meow(n):
+    for _ in range(n):
+        print("meow")
+
+
+main()        

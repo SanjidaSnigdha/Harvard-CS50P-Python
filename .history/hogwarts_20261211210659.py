@@ -1,0 +1,11 @@
+students = {"Hermione": "Gryffindor",
+            "Harry": "Gryffindor",
+            "Ron": "Gryffindor",
+            "Draco": "Slytherin",
+            }
+
+print(students["Hermione"])
+print(students["H"])
+print(students["Hermione"])
+print(students["Hermione"])
+print(students["Hermione"])

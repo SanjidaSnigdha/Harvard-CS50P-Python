@@ -1,0 +1,2 @@
+students = ["Hermino", "Harry", "Ron"]
+
